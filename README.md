@@ -1,6 +1,8 @@
-# Scripts
+<p align="center"><img src=".images/icon.png" width="96" alt="scripts"></p>
 
-Small single-file scripts that don't need a repository of their own. Each one lives in its own folder.
+<h1 align="center">scripts</h1>
+
+<p align="center">Small Windows scripts that fix one annoying thing each and don't need a repository of their own.</p>
 
 | Script | What it does |
 | :--- | :--- |
@@ -10,9 +12,13 @@ Small single-file scripts that don't need a repository of their own. Each one li
 
 ![The Sonar Volume Guard window, drawn with example apps and devices](.images/sonar-volume-guard.svg)
 
-A Windows script for PCs that use SteelSeries Sonar. Pick the apps that should stay silent on Sonar's
-output devices (Discord by default, on Sonar's Microphone and Stream devices). Then pick the
-microphones that call apps should not be able to turn down, and the level to keep them at.
+I'd set my microphone where I wanted it, get on a call, and the app would helpfully change it for me. I couldn't find a
+setting in Windows that told it to leave my microphone alone, so I wrote a small program that puts the volume right
+back.
+
+It's for PCs with SteelSeries Sonar. Pick the microphones that call apps shouldn't touch and the level to keep them at.
+It also does the opposite job: pick the apps that should stay silent on Sonar's output devices, and it holds them at 0.
+Until you change it, that's Discord on Sonar's Microphone and Stream devices.
 
 ```mermaid
 flowchart LR

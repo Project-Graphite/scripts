@@ -2,7 +2,7 @@
 
 <h1 align="center">scripts</h1>
 
-<p align="center">Small Windows scripts that fix one annoying thing each and don't need a repository of their own.</p>
+<p align="center">Small Windows scripts for everyday tasks.</p>
 
 | Script | What it does |
 | :--- | :--- |
@@ -12,13 +12,9 @@
 
 ![The Sonar Volume Guard window, drawn with example apps and devices](.images/sonar-volume-guard.svg)
 
-I'd set my microphone where I wanted it, get on a call, and the app would helpfully change it for me. I couldn't find a
-setting in Windows that told it to leave my microphone alone, so I wrote a small program that puts the volume right
-back.
+Sonar Volume Guard keeps your microphone at the level you choose, even when a call app changes it. It requires SteelSeries Sonar.
 
-It's for PCs with SteelSeries Sonar. Pick the microphones that call apps shouldn't touch and the level to keep them at.
-It also does the opposite job: pick the apps that should stay silent on Sonar's output devices, and it holds them at 0.
-Until you change it, that's Discord on Sonar's Microphone and Stream devices.
+You can also keep selected apps muted on Sonar output devices. By default, it mutes Discord on Sonar's Microphone and Stream devices.
 
 ```mermaid
 flowchart LR
@@ -28,10 +24,9 @@ flowchart LR
     Watcher -->|10 times a second| Hold[Checked microphones held at your level]
 ```
 
-**Use it:** double-click `Sonar Volume Guard.cmd`, check what you want, then press **Save and run at
-startup**. It copies itself to `%LOCALAPPDATA%\SonarVolumeGuard`, adds a shortcut to your Startup folder
-and starts watching straight away. Run the file again to change the lists, or press **Remove** to
-uninstall. Apps it muted stay muted until you raise them in the volume mixer.
+**Use it:** double-click `Sonar Volume Guard.cmd`, choose your apps and devices, then press **Save and run at startup**. The script copies itself to `%LOCALAPPDATA%\SonarVolumeGuard`, adds a Startup shortcut and starts monitoring immediately.
+
+Run the file again to change your choices or press **Remove** to uninstall. Muted apps stay muted until you raise their volume in the volume mixer.
 
 Needs Windows with Windows PowerShell 5.1. Nothing to install.
 
